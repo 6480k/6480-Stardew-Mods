@@ -10,12 +10,12 @@
 			"Action": "EditData",
 			"Target": "Data/Objects",
 			"Entries": {
-				"6480.kyle_PotatoTikkaMasala": {
-					"Name": "6480.kyle_PotatoTikkaMasala",
+				"6480.kyle_MushroomMarsala": {
+					"Name": "6480.kyle_MushroomMarsala",
 					"Category": -7,
 					"Type": "Cooking",
-					"DisplayName": "Potato Tikka Masala",
-					"Description": "A simple curry made with spiced potatoes.",
+					"DisplayName": "Mushroom Marsala",
+					"Description": "Mushrooms in a rich and creamy wine sauce, served over fluffy mashed potatoes.",
 					"Texture": "6480.kyle/objects",
 					"Price": 500,
 					"Edibility": 80,
@@ -25,11 +25,12 @@
 							"Duration": 1000,
 							"CustomAttributes": {
 								"Attack": 2.0,
+								"Defense": 1.0
 							}
 						}
 					],
 					"ContextTags": [
-						"color_orange"
+						"color_sand"
 					]
 				}
 			}
@@ -38,24 +39,8 @@
 			"Action": "EditData",
 			"Target": "Data/CookingRecipes",
 			"Entries": {
-				"6480.kyle_PotatoTikkaMasala": "192 1 396 1 256 1 260 1/25 5/6480.kyle_PotatoTikkaMasala/none/",
+				"6480.kyle_MushroomMarsala": "348 1 404 1 -6 1 192 1/25 5/6480.kyle_MushroomMarsala/none/",
 			}
 		},
-		{
-			"Action": "EditData",
-			"Target": "Data/NPCGiftTastes",
-			"TextOperations": [
-				{
-					"Operation": "Append",
-					"Target": [
-						"Fields",
-						"Shane",
-						1
-					],
-					"Value": "6480.kyle_PotatoTikkaMasala",
-					"Delimiter": " "
-				},
-			]
-		}
 	]
 }

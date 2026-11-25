@@ -1,0 +1,1720 @@
+{
+	"Format": "2.8.0",
+	"Changes": [
+		{
+			"Action": "Load",
+			"Target": "6480.artisangoodscolorsvanilla/wine, 6480.artisangoodscolorsvanilla/juice, 6480.artisangoodscolorsvanilla/driedfruit, 6480.artisangoodscolorsvanilla/pickles, 6480.artisangoodscolorsvanilla/jelly, 6480.artisangoodscolorsvanilla/honey",
+			"FromFile": "assets/{{TargetWithoutPath}}.png"
+		},
+		{
+			"Action": "EditData",
+			"Target": "mushymato.DISCO/Data/6480.artisangoodscolorsvanilla",
+			"Entries": {
+				"348": {
+					"TypeIdentifier": "(O)",
+					"LocalItemId": "348",
+					"SourceTextures": "6480.artisangoodscolorsvanilla/wine",
+					"SourceSpritePerIndex": 2,
+					"ConfigIconSpriteIndex": 2,
+					"PreserveIconScale": "0.5",
+					"Rules": [
+						{
+							"RequiredColor": "color_black",
+							"SpriteIndexList": 0
+						},
+						{
+							"RequiredColor": "color_dark_gray",
+							"SpriteIndexList": 8
+						},
+						{
+							"RequiredColor": "color_gray",
+							"SpriteIndexList": 16
+						},
+						{
+							"RequiredColor": "color_white",
+							"SpriteIndexList": 24
+						},
+						{
+							"RequiredColor": "color_iron",
+							"SpriteIndexList": 32
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_prismatic"
+							},
+							"SpriteIndexList": 40,
+							"Precedence": -400
+						},
+						{
+							"RequiredColor": "color_red",
+							"SpriteIndexList": 2
+						},
+						{
+							"RequiredColor": "color_dark_red",
+							"SpriteIndexList": 10
+						},
+						{
+							"RequiredColor": "color_pink",
+							"SpriteIndexList": 18
+						},
+						{
+							"RequiredColor": "color_salmon",
+							"SpriteIndexList": 26
+						},
+						{
+							"RequiredColor": "color_orange",
+							"SpriteIndexList": 4
+						},
+						{
+							"RequiredColor": "color_dark_orange",
+							"SpriteIndexList": 12
+						},
+						{
+							"RequiredColor": "color_brown",
+							"SpriteIndexList": 20
+						},
+						{
+							"RequiredColor": "color_dark_brown",
+							"SpriteIndexList": 28
+						},
+						{
+							"RequiredColor": "color_copper",
+							"SpriteIndexList": 36
+						},
+						{
+							"RequiredColor": "color_green",
+							"SpriteIndexList": 56
+						},
+						{
+							"RequiredColor": "color_dark_green",
+							"SpriteIndexList": 64
+						},
+						{
+							"RequiredColor": "color_lime",
+							"SpriteIndexList": 72
+						},
+						{
+							"RequiredColor": "color_yellow_green",
+							"SpriteIndexList": 80
+						},
+						{
+							"RequiredColor": "color_jade",
+							"SpriteIndexList": 88
+						},
+						{
+							"RequiredColor": "color_sea_green",
+							"SpriteIndexList": 96
+						},
+						{
+							"RequiredColor": "color_blue",
+							"SpriteIndexList": 42
+						},
+						{
+							"RequiredColor": "color_dark_blue",
+							"SpriteIndexList": 50
+						},
+						{
+							"RequiredColor": "color_light_cyan",
+							"SpriteIndexList": 58
+						},
+						{
+							"RequiredColor": "color_dark_cyan",
+							"SpriteIndexList": 66
+						},
+						{
+							"RequiredColor": "color_cyan",
+							"SpriteIndexList": 74
+						},
+						{
+							"RequiredColor": "color_aquamarine",
+							"SpriteIndexList": 82
+						},
+						{
+							"RequiredColor": "color_purple",
+							"SpriteIndexList": 52
+						},
+						{
+							"RequiredColor": "color_dark_purple",
+							"SpriteIndexList": 60
+						},
+						{
+							"RequiredColor": "color_dark_pink",
+							"SpriteIndexList": 68
+						},
+						{
+							"RequiredColor": "color_pale_violet_red",
+							"SpriteIndexList": 76
+						},
+						{
+							"RequiredColor": "color_poppyseed",
+							"SpriteIndexList": 84
+						},
+						{
+							"RequiredColor": "color_iridium",
+							"SpriteIndexList": 92
+						},
+						{
+							"RequiredColor": "color_yellow",
+							"SpriteIndexList": 108
+						},
+						{
+							"RequiredColor": "color_dark_yellow",
+							"SpriteIndexList": 116
+						},
+						{
+							"RequiredColor": "color_gold",
+							"SpriteIndexList": 124
+						},
+						{
+							"RequiredColor": "color_sand",
+							"SpriteIndexList": 132
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_254"
+							},
+							"SpriteIndexList": 6,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_613"
+							},
+							"SpriteIndexList": 14,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_258"
+							},
+							"SpriteIndexList": 22,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_454"
+							},
+							"SpriteIndexList": 30,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_88"
+							},
+							"SpriteIndexList": 38,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_91"
+							},
+							"SpriteIndexList": 46,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_16"
+							},
+							"SpriteIndexList": 54,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_272"
+							},
+							"SpriteIndexList": 62,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_264"
+							},
+							"SpriteIndexList": 70,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_398"
+							},
+							"SpriteIndexList": 78,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_406"
+							},
+							"SpriteIndexList": 86,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_410"
+							},
+							"SpriteIndexList": 94,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_636"
+							},
+							"SpriteIndexList": 102,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_637"
+							},
+							"SpriteIndexList": 110,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_829"
+							},
+							"SpriteIndexList": 118,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_830"
+							},
+							"SpriteIndexList": 126,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_832"
+							},
+							"SpriteIndexList": 134,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_powdermelon"
+							},
+							"SpriteIndexList": 128,
+							"Precedence": -400
+						}
+					]
+				},
+				"350": {
+					"TypeIdentifier": "(O)",
+					"LocalItemId": "350",
+					"SourceTextures": "6480.artisangoodscolorsvanilla/juice",
+					"SourceSpritePerIndex": 2,
+					"ConfigIconSpriteIndex": 56,
+					"PreserveIconScale": "0.5",
+					"Rules": [
+						{
+							"RequiredColor": "color_black",
+							"SpriteIndexList": 0
+						},
+						{
+							"RequiredColor": "color_dark_gray",
+							"SpriteIndexList": 8
+						},
+						{
+							"RequiredColor": "color_gray",
+							"SpriteIndexList": 16
+						},
+						{
+							"RequiredColor": "color_white",
+							"SpriteIndexList": 24
+						},
+						{
+							"RequiredColor": "color_iron",
+							"SpriteIndexList": 32
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_prismatic"
+							},
+							"SpriteIndexList": 40,
+							"Precedence": -400
+						},
+						{
+							"RequiredColor": "color_red",
+							"SpriteIndexList": 2
+						},
+						{
+							"RequiredColor": "color_dark_red",
+							"SpriteIndexList": 10
+						},
+						{
+							"RequiredColor": "color_pink",
+							"SpriteIndexList": 18
+						},
+						{
+							"RequiredColor": "color_salmon",
+							"SpriteIndexList": 26
+						},
+						{
+							"RequiredColor": "color_orange",
+							"SpriteIndexList": 4
+						},
+						{
+							"RequiredColor": "color_dark_orange",
+							"SpriteIndexList": 12
+						},
+						{
+							"RequiredColor": "color_brown",
+							"SpriteIndexList": 20
+						},
+						{
+							"RequiredColor": "color_dark_brown",
+							"SpriteIndexList": 28
+						},
+						{
+							"RequiredColor": "color_copper",
+							"SpriteIndexList": 36
+						},
+						{
+							"RequiredColor": "color_green",
+							"SpriteIndexList": 56
+						},
+						{
+							"RequiredColor": "color_dark_green",
+							"SpriteIndexList": 64
+						},
+						{
+							"RequiredColor": "color_lime",
+							"SpriteIndexList": 72
+						},
+						{
+							"RequiredColor": "color_yellow_green",
+							"SpriteIndexList": 80
+						},
+						{
+							"RequiredColor": "color_jade",
+							"SpriteIndexList": 88
+						},
+						{
+							"RequiredColor": "color_sea_green",
+							"SpriteIndexList": 96
+						},
+						{
+							"RequiredColor": "color_blue",
+							"SpriteIndexList": 42
+						},
+						{
+							"RequiredColor": "color_dark_blue",
+							"SpriteIndexList": 50
+						},
+						{
+							"RequiredColor": "color_light_cyan",
+							"SpriteIndexList": 58
+						},
+						{
+							"RequiredColor": "color_dark_cyan",
+							"SpriteIndexList": 66
+						},
+						{
+							"RequiredColor": "color_cyan",
+							"SpriteIndexList": 74
+						},
+						{
+							"RequiredColor": "color_aquamarine",
+							"SpriteIndexList": 82
+						},
+						{
+							"RequiredColor": "color_purple",
+							"SpriteIndexList": 52
+						},
+						{
+							"RequiredColor": "color_dark_purple",
+							"SpriteIndexList": 60
+						},
+						{
+							"RequiredColor": "color_dark_pink",
+							"SpriteIndexList": 68
+						},
+						{
+							"RequiredColor": "color_pale_violet_red",
+							"SpriteIndexList": 76
+						},
+						{
+							"RequiredColor": "color_poppyseed",
+							"SpriteIndexList": 84
+						},
+						{
+							"RequiredColor": "color_iridium",
+							"SpriteIndexList": 92
+						},
+						{
+							"RequiredColor": "color_yellow",
+							"SpriteIndexList": 108
+						},
+						{
+							"RequiredColor": "color_dark_yellow",
+							"SpriteIndexList": 116
+						},
+						{
+							"RequiredColor": "color_gold",
+							"SpriteIndexList": 124
+						},
+						{
+							"RequiredColor": "color_sand",
+							"SpriteIndexList": 132
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_254"
+							},
+							"SpriteIndexList": 6,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_613"
+							},
+							"SpriteIndexList": 14,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_258"
+							},
+							"SpriteIndexList": 22,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_454"
+							},
+							"SpriteIndexList": 30,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_88"
+							},
+							"SpriteIndexList": 38,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_91"
+							},
+							"SpriteIndexList": 46,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_16"
+							},
+							"SpriteIndexList": 54,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_272"
+							},
+							"SpriteIndexList": 62,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_264"
+							},
+							"SpriteIndexList": 70,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_398"
+							},
+							"SpriteIndexList": 78,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_406"
+							},
+							"SpriteIndexList": 86,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_410"
+							},
+							"SpriteIndexList": 94,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_636"
+							},
+							"SpriteIndexList": 102,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_637"
+							},
+							"SpriteIndexList": 110,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_829"
+							},
+							"SpriteIndexList": 118,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_830"
+							},
+							"SpriteIndexList": 126,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_832"
+							},
+							"SpriteIndexList": 134,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_powdermelon"
+							},
+							"SpriteIndexList": 128,
+							"Precedence": -400
+						}
+					]
+				},
+				"DriedFruit": {
+					"TypeIdentifier": "(O)",
+					"LocalItemId": "DriedFruit",
+					"SourceTextures": "6480.artisangoodscolorsvanilla/driedfruit",
+					"SourceSpritePerIndex": 2,
+					"ConfigIconSpriteIndex": 4,
+					"PreserveIconScale": "0.5",
+					"Rules": [
+						{
+							"RequiredColor": "color_black",
+							"SpriteIndexList": 0
+						},
+						{
+							"RequiredColor": "color_dark_gray",
+							"SpriteIndexList": 8
+						},
+						{
+							"RequiredColor": "color_gray",
+							"SpriteIndexList": 16
+						},
+						{
+							"RequiredColor": "color_white",
+							"SpriteIndexList": 24
+						},
+						{
+							"RequiredColor": "color_iron",
+							"SpriteIndexList": 32
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_prismatic"
+							},
+							"SpriteIndexList": 40,
+							"Precedence": -400
+						},
+						{
+							"RequiredColor": "color_red",
+							"SpriteIndexList": 2
+						},
+						{
+							"RequiredColor": "color_dark_red",
+							"SpriteIndexList": 10
+						},
+						{
+							"RequiredColor": "color_pink",
+							"SpriteIndexList": 18
+						},
+						{
+							"RequiredColor": "color_salmon",
+							"SpriteIndexList": 26
+						},
+						{
+							"RequiredColor": "color_orange",
+							"SpriteIndexList": 4
+						},
+						{
+							"RequiredColor": "color_dark_orange",
+							"SpriteIndexList": 12
+						},
+						{
+							"RequiredColor": "color_brown",
+							"SpriteIndexList": 20
+						},
+						{
+							"RequiredColor": "color_dark_brown",
+							"SpriteIndexList": 28
+						},
+						{
+							"RequiredColor": "color_copper",
+							"SpriteIndexList": 36
+						},
+						{
+							"RequiredColor": "color_green",
+							"SpriteIndexList": 56
+						},
+						{
+							"RequiredColor": "color_dark_green",
+							"SpriteIndexList": 64
+						},
+						{
+							"RequiredColor": "color_lime",
+							"SpriteIndexList": 72
+						},
+						{
+							"RequiredColor": "color_yellow_green",
+							"SpriteIndexList": 80
+						},
+						{
+							"RequiredColor": "color_jade",
+							"SpriteIndexList": 88
+						},
+						{
+							"RequiredColor": "color_sea_green",
+							"SpriteIndexList": 96
+						},
+						{
+							"RequiredColor": "color_blue",
+							"SpriteIndexList": 42
+						},
+						{
+							"RequiredColor": "color_dark_blue",
+							"SpriteIndexList": 50
+						},
+						{
+							"RequiredColor": "color_light_cyan",
+							"SpriteIndexList": 58
+						},
+						{
+							"RequiredColor": "color_dark_cyan",
+							"SpriteIndexList": 66
+						},
+						{
+							"RequiredColor": "color_cyan",
+							"SpriteIndexList": 74
+						},
+						{
+							"RequiredColor": "color_aquamarine",
+							"SpriteIndexList": 82
+						},
+						{
+							"RequiredColor": "color_purple",
+							"SpriteIndexList": 52
+						},
+						{
+							"RequiredColor": "color_dark_purple",
+							"SpriteIndexList": 60
+						},
+						{
+							"RequiredColor": "color_dark_pink",
+							"SpriteIndexList": 68
+						},
+						{
+							"RequiredColor": "color_pale_violet_red",
+							"SpriteIndexList": 76
+						},
+						{
+							"RequiredColor": "color_poppyseed",
+							"SpriteIndexList": 84
+						},
+						{
+							"RequiredColor": "color_iridium",
+							"SpriteIndexList": 92
+						},
+						{
+							"RequiredColor": "color_yellow",
+							"SpriteIndexList": 108
+						},
+						{
+							"RequiredColor": "color_dark_yellow",
+							"SpriteIndexList": 116
+						},
+						{
+							"RequiredColor": "color_gold",
+							"SpriteIndexList": 124
+						},
+						{
+							"RequiredColor": "color_sand",
+							"SpriteIndexList": 132
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_254"
+							},
+							"SpriteIndexList": 6,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_613"
+							},
+							"SpriteIndexList": 14,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_258"
+							},
+							"SpriteIndexList": 22,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_454"
+							},
+							"SpriteIndexList": 30,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_88"
+							},
+							"SpriteIndexList": 38,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_91"
+							},
+							"SpriteIndexList": 46,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_16"
+							},
+							"SpriteIndexList": 54,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_272"
+							},
+							"SpriteIndexList": 62,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_264"
+							},
+							"SpriteIndexList": 70,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_398"
+							},
+							"SpriteIndexList": 78,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_406"
+							},
+							"SpriteIndexList": 86,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_410"
+							},
+							"SpriteIndexList": 94,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_636"
+							},
+							"SpriteIndexList": 102,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_637"
+							},
+							"SpriteIndexList": 110,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_829"
+							},
+							"SpriteIndexList": 118,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_830"
+							},
+							"SpriteIndexList": 126,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_832"
+							},
+							"SpriteIndexList": 134,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_powdermelon"
+							},
+							"SpriteIndexList": 128,
+							"Precedence": -400
+						}
+					]
+				},
+				"342": {
+					"TypeIdentifier": "(O)",
+					"LocalItemId": "342",
+					"SourceTextures": "6480.artisangoodscolorsvanilla/pickles",
+					"SourceSpritePerIndex": 2,
+					"ConfigIconSpriteIndex": 56,
+					"PreserveIconScale": "0.5",
+					"Rules": [
+						{
+							"RequiredColor": "color_black",
+							"SpriteIndexList": 0
+						},
+						{
+							"RequiredColor": "color_dark_gray",
+							"SpriteIndexList": 8
+						},
+						{
+							"RequiredColor": "color_gray",
+							"SpriteIndexList": 16
+						},
+						{
+							"RequiredColor": "color_white",
+							"SpriteIndexList": 24
+						},
+						{
+							"RequiredColor": "color_iron",
+							"SpriteIndexList": 32
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_prismatic"
+							},
+							"SpriteIndexList": 40,
+							"Precedence": -400
+						},
+						{
+							"RequiredColor": "color_red",
+							"SpriteIndexList": 2
+						},
+						{
+							"RequiredColor": "color_dark_red",
+							"SpriteIndexList": 10
+						},
+						{
+							"RequiredColor": "color_pink",
+							"SpriteIndexList": 18
+						},
+						{
+							"RequiredColor": "color_salmon",
+							"SpriteIndexList": 26
+						},
+						{
+							"RequiredColor": "color_orange",
+							"SpriteIndexList": 4
+						},
+						{
+							"RequiredColor": "color_dark_orange",
+							"SpriteIndexList": 12
+						},
+						{
+							"RequiredColor": "color_brown",
+							"SpriteIndexList": 20
+						},
+						{
+							"RequiredColor": "color_dark_brown",
+							"SpriteIndexList": 28
+						},
+						{
+							"RequiredColor": "color_copper",
+							"SpriteIndexList": 36
+						},
+						{
+							"RequiredColor": "color_green",
+							"SpriteIndexList": 56
+						},
+						{
+							"RequiredColor": "color_dark_green",
+							"SpriteIndexList": 64
+						},
+						{
+							"RequiredColor": "color_lime",
+							"SpriteIndexList": 72
+						},
+						{
+							"RequiredColor": "color_yellow_green",
+							"SpriteIndexList": 80
+						},
+						{
+							"RequiredColor": "color_jade",
+							"SpriteIndexList": 88
+						},
+						{
+							"RequiredColor": "color_sea_green",
+							"SpriteIndexList": 96
+						},
+						{
+							"RequiredColor": "color_blue",
+							"SpriteIndexList": 42
+						},
+						{
+							"RequiredColor": "color_dark_blue",
+							"SpriteIndexList": 50
+						},
+						{
+							"RequiredColor": "color_light_cyan",
+							"SpriteIndexList": 58
+						},
+						{
+							"RequiredColor": "color_dark_cyan",
+							"SpriteIndexList": 66
+						},
+						{
+							"RequiredColor": "color_cyan",
+							"SpriteIndexList": 74
+						},
+						{
+							"RequiredColor": "color_aquamarine",
+							"SpriteIndexList": 82
+						},
+						{
+							"RequiredColor": "color_purple",
+							"SpriteIndexList": 52
+						},
+						{
+							"RequiredColor": "color_dark_purple",
+							"SpriteIndexList": 60
+						},
+						{
+							"RequiredColor": "color_dark_pink",
+							"SpriteIndexList": 68
+						},
+						{
+							"RequiredColor": "color_pale_violet_red",
+							"SpriteIndexList": 76
+						},
+						{
+							"RequiredColor": "color_poppyseed",
+							"SpriteIndexList": 84
+						},
+						{
+							"RequiredColor": "color_iridium",
+							"SpriteIndexList": 92
+						},
+						{
+							"RequiredColor": "color_yellow",
+							"SpriteIndexList": 108
+						},
+						{
+							"RequiredColor": "color_dark_yellow",
+							"SpriteIndexList": 116
+						},
+						{
+							"RequiredColor": "color_gold",
+							"SpriteIndexList": 124
+						},
+						{
+							"RequiredColor": "color_sand",
+							"SpriteIndexList": 132
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_254"
+							},
+							"SpriteIndexList": 6,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_613"
+							},
+							"SpriteIndexList": 14,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_258"
+							},
+							"SpriteIndexList": 22,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_454"
+							},
+							"SpriteIndexList": 30,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_88"
+							},
+							"SpriteIndexList": 38,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_91"
+							},
+							"SpriteIndexList": 46,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_16"
+							},
+							"SpriteIndexList": 54,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_272"
+							},
+							"SpriteIndexList": 62,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_264"
+							},
+							"SpriteIndexList": 70,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_398"
+							},
+							"SpriteIndexList": 78,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_406"
+							},
+							"SpriteIndexList": 86,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_410"
+							},
+							"SpriteIndexList": 94,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_636"
+							},
+							"SpriteIndexList": 102,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_637"
+							},
+							"SpriteIndexList": 110,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_829"
+							},
+							"SpriteIndexList": 118,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_830"
+							},
+							"SpriteIndexList": 126,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_832"
+							},
+							"SpriteIndexList": 134,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_powdermelon"
+							},
+							"SpriteIndexList": 128,
+							"Precedence": -400
+						}
+					]
+				},
+				"344": {
+					"TypeIdentifier": "(O)",
+					"LocalItemId": "344",
+					"SourceTextures": "6480.artisangoodscolorsvanilla/jelly",
+					"SourceSpritePerIndex": 2,
+					"ConfigIconSpriteIndex": 2,
+					"PreserveIconScale": "0.5",
+					"Rules": [
+						{
+							"RequiredColor": "color_black",
+							"SpriteIndexList": 0
+						},
+						{
+							"RequiredColor": "color_dark_gray",
+							"SpriteIndexList": 8
+						},
+						{
+							"RequiredColor": "color_gray",
+							"SpriteIndexList": 16
+						},
+						{
+							"RequiredColor": "color_white",
+							"SpriteIndexList": 24
+						},
+						{
+							"RequiredColor": "color_iron",
+							"SpriteIndexList": 32
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_prismatic"
+							},
+							"SpriteIndexList": 40,
+							"Precedence": -400
+						},
+						{
+							"RequiredColor": "color_red",
+							"SpriteIndexList": 2
+						},
+						{
+							"RequiredColor": "color_dark_red",
+							"SpriteIndexList": 10
+						},
+						{
+							"RequiredColor": "color_pink",
+							"SpriteIndexList": 18
+						},
+						{
+							"RequiredColor": "color_salmon",
+							"SpriteIndexList": 26
+						},
+						{
+							"RequiredColor": "color_orange",
+							"SpriteIndexList": 4
+						},
+						{
+							"RequiredColor": "color_dark_orange",
+							"SpriteIndexList": 12
+						},
+						{
+							"RequiredColor": "color_brown",
+							"SpriteIndexList": 20
+						},
+						{
+							"RequiredColor": "color_dark_brown",
+							"SpriteIndexList": 28
+						},
+						{
+							"RequiredColor": "color_copper",
+							"SpriteIndexList": 36
+						},
+						{
+							"RequiredColor": "color_green",
+							"SpriteIndexList": 56
+						},
+						{
+							"RequiredColor": "color_dark_green",
+							"SpriteIndexList": 64
+						},
+						{
+							"RequiredColor": "color_lime",
+							"SpriteIndexList": 72
+						},
+						{
+							"RequiredColor": "color_yellow_green",
+							"SpriteIndexList": 80
+						},
+						{
+							"RequiredColor": "color_jade",
+							"SpriteIndexList": 88
+						},
+						{
+							"RequiredColor": "color_sea_green",
+							"SpriteIndexList": 96
+						},
+						{
+							"RequiredColor": "color_blue",
+							"SpriteIndexList": 42
+						},
+						{
+							"RequiredColor": "color_dark_blue",
+							"SpriteIndexList": 50
+						},
+						{
+							"RequiredColor": "color_light_cyan",
+							"SpriteIndexList": 58
+						},
+						{
+							"RequiredColor": "color_dark_cyan",
+							"SpriteIndexList": 66
+						},
+						{
+							"RequiredColor": "color_cyan",
+							"SpriteIndexList": 74
+						},
+						{
+							"RequiredColor": "color_aquamarine",
+							"SpriteIndexList": 82
+						},
+						{
+							"RequiredColor": "color_purple",
+							"SpriteIndexList": 52
+						},
+						{
+							"RequiredColor": "color_dark_purple",
+							"SpriteIndexList": 60
+						},
+						{
+							"RequiredColor": "color_dark_pink",
+							"SpriteIndexList": 68
+						},
+						{
+							"RequiredColor": "color_pale_violet_red",
+							"SpriteIndexList": 76
+						},
+						{
+							"RequiredColor": "color_poppyseed",
+							"SpriteIndexList": 84
+						},
+						{
+							"RequiredColor": "color_iridium",
+							"SpriteIndexList": 92
+						},
+						{
+							"RequiredColor": "color_yellow",
+							"SpriteIndexList": 108
+						},
+						{
+							"RequiredColor": "color_dark_yellow",
+							"SpriteIndexList": 116
+						},
+						{
+							"RequiredColor": "color_gold",
+							"SpriteIndexList": 124
+						},
+						{
+							"RequiredColor": "color_sand",
+							"SpriteIndexList": 132
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_254"
+							},
+							"SpriteIndexList": 6,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_613"
+							},
+							"SpriteIndexList": 14,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_258"
+							},
+							"SpriteIndexList": 22,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_454"
+							},
+							"SpriteIndexList": 30,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_88"
+							},
+							"SpriteIndexList": 38,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_91"
+							},
+							"SpriteIndexList": 46,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_16"
+							},
+							"SpriteIndexList": 54,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_272"
+							},
+							"SpriteIndexList": 62,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_264"
+							},
+							"SpriteIndexList": 70,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_398"
+							},
+							"SpriteIndexList": 78,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_406"
+							},
+							"SpriteIndexList": 86,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_410"
+							},
+							"SpriteIndexList": 94,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_636"
+							},
+							"SpriteIndexList": 102,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_637"
+							},
+							"SpriteIndexList": 110,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_829"
+							},
+							"SpriteIndexList": 118,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_830"
+							},
+							"SpriteIndexList": 126,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_832"
+							},
+							"SpriteIndexList": 134,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_powdermelon"
+							},
+							"SpriteIndexList": 128,
+							"Precedence": -400
+						}
+					]
+				},
+				"340": {
+					"TypeIdentifier": "(O)",
+					"LocalItemId": "340",
+					"SourceTextures": "6480.artisangoodscolorsvanilla/honey",
+					"SourceSpritePerIndex": 2,
+					"ConfigIconSpriteIndex": 108,
+					"PreserveIconScale": "0.5",
+					"Rules": [
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_black"
+							},
+							"SpriteIndexList": 0,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_dark_gray"
+							},
+							"SpriteIndexList": 8,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_gray"
+							},
+							"SpriteIndexList": 16,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_white"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 24
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_iron"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 32
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_prismatic"
+							},
+							"SpriteIndexList": 40,
+							"Precedence": -400
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_red"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 2
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_dark_red"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 10
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_pink"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 18
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_salmon"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 26
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_orange"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 4
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_dark_orange"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 12
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_brown"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 20
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_dark_brown"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 28
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_copper"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 36
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_green"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 56
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_dark_green"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 64
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_lime"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 72
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_yellow_green"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 80
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_jade"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 88
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_sea_green"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 96
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_blue"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 42
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_dark_blue"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 50
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_light_cyan"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 58
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_dark_cyan"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 66
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_cyan"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 74
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_aquamarine"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 82
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_purple"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 52
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_dark_purple"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 60
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_dark_pink"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 68
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_pale_violet_red"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 76
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_poppyseed"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 84
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_iridium"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 92
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_yellow"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 108
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_dark_yellow"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 116
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_gold"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 124
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_sand"
+							},
+							"Precedence": -400,
+							"SpriteIndexList": 132
+						},
+					]
+				}
+			}
+		}
+	]
+}
