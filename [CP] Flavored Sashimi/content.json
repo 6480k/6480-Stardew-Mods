@@ -1,0 +1,215 @@
+{
+	"Format": "2.8.0",
+	"Changes": [
+		{
+			"Action": "Load",
+			"Target": "6480.flavoredsashimi/sashimi",
+			"FromFile": "assets/{{TargetWithoutPath}}.png"
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"Fields": {
+				"227": {
+					"Texture": "6480.flavoredsashimi/sashimi",
+					"SpriteIndex": 66,
+					"ColorOverlayFromNextIndex": true
+				}
+			}
+		},
+		{
+			"Action": "EditData",
+			"Target": "selph.ExtraMachineConfig/ExtraCraftingConfig",
+			"Entries": {
+				"Sashimi": {
+					"Id": "Sashimi",
+					"IngredientConfigs": [
+						{
+							"Id": "category_fish",
+							"ItemId": "-4",
+							"InputPreserveId": "DROP_IN_ID",
+							"OutputPreserveId": 0,
+							"OutputColor": 0,
+							"OutputPriceMultiplier": 1.3
+						}
+					],
+					"ObjectDisplayName": "{{i18n:Sashimi_flavored}}",
+					"ObjectInternalName": "Sashimi PRESERVE_ID_0"
+				}
+			}
+		},
+		{
+			"Action": "EditData",
+			"Target": "mushymato.DISCO/Data/6480.flavoredsashimi",
+			"Entries": {
+				"227": {
+					"TypeIdentifier": "(O)",
+					"LocalItemId": "227",
+					"SourceTextures": "6480.flavoredsashimi/sashimi",
+					"SourceSpritePerIndex": 2,
+					"ConfigIconSpriteIndex": 80,
+					"Rules": [
+						{
+							"RequiredColor": "color_black",
+							"SpriteIndexList": 0
+						},
+						{
+							"RequiredColor": "color_dark_gray",
+							"SpriteIndexList": 10
+						},
+						{
+							"RequiredColor": "color_gray",
+							"SpriteIndexList": 20
+						},
+						{
+							"RequiredColor": "color_white",
+							"SpriteIndexList": 30
+						},
+						{
+							"RequiredColor": "color_iron",
+							"SpriteIndexList": 40
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_prismatic"
+							},
+							"SpriteIndexList": 50,
+							"Precedence": -400
+						},
+						{
+							"RequiredColor": "color_red",
+							"SpriteIndexList": 60
+						},
+						{
+							"RequiredColor": "color_dark_red",
+							"SpriteIndexList": 70
+						},
+						{
+							"RequiredColor": "color_pink",
+							"SpriteIndexList": 80
+						},
+						{
+							"RequiredColor": "color_salmon",
+							"SpriteIndexList": 90
+						},
+						{
+							"RequiredColor": "color_orange",
+							"SpriteIndexList": 8
+						},
+						{
+							"RequiredColor": "color_dark_orange",
+							"SpriteIndexList": 18
+						},
+						{
+							"RequiredColor": "color_brown",
+							"SpriteIndexList": 28
+						},
+						{
+							"RequiredColor": "color_dark_brown",
+							"SpriteIndexList": 38
+						},
+						{
+							"RequiredColor": "color_copper",
+							"SpriteIndexList": 48
+						},
+						{
+							"RequiredColor": "color_green",
+							"SpriteIndexList": 6
+						},
+						{
+							"RequiredColor": "color_dark_green",
+							"SpriteIndexList": 16
+						},
+						{
+							"RequiredColor": "color_lime",
+							"SpriteIndexList": 26
+						},
+						{
+							"RequiredColor": "color_yellow_green",
+							"SpriteIndexList": 36
+						},
+						{
+							"RequiredColor": "color_jade",
+							"SpriteIndexList": 46
+						},
+						{
+							"RequiredColor": "color_sea_green",
+							"SpriteIndexList": 56
+						},
+						{
+							"RequiredColor": "color_blue",
+							"SpriteIndexList": 2
+						},
+						{
+							"RequiredColor": "color_dark_blue",
+							"SpriteIndexList": 12
+						},
+						{
+							"RequiredColor": "color_light_cyan",
+							"SpriteIndexList": 22
+						},
+						{
+							"RequiredColor": "color_dark_cyan",
+							"SpriteIndexList": 32
+						},
+						{
+							"RequiredColor": "color_cyan",
+							"SpriteIndexList": 42
+						},
+						{
+							"RequiredColor": "color_aquamarine",
+							"SpriteIndexList": 52
+						},
+						{
+							"RequiredColor": "color_purple",
+							"SpriteIndexList": 4
+						},
+						{
+							"RequiredColor": "color_dark_purple",
+							"SpriteIndexList": 14
+						},
+						{
+							"RequiredColor": "color_dark_pink",
+							"SpriteIndexList": 24
+						},
+						{
+							"RequiredColor": "color_pale_violet_red",
+							"SpriteIndexList": 34
+						},
+						{
+							"RequiredColor": "color_poppyseed",
+							"SpriteIndexList": 44
+						},
+						{
+							"RequiredColor": "color_iridium",
+							"SpriteIndexList": 54
+						},
+						{
+							"RequiredColor": "color_yellow",
+							"SpriteIndexList": 62
+						},
+						{
+							"RequiredColor": "color_dark_yellow",
+							"SpriteIndexList": 72
+						},
+						{
+							"RequiredColor": "color_gold",
+							"SpriteIndexList": 82
+						},
+						{
+							"RequiredColor": "color_sand",
+							"SpriteIndexList": 92
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_138"
+							},
+							"SpriteIndexList": 64,
+							"Precedence": -400
+						}
+					]
+				}
+			}
+		}
+	]
+}

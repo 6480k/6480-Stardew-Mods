@@ -3,7 +3,7 @@
 	"Changes": [
 		{
 			"Action": "Load",
-			"Target": "6480.artisangoodscolorsvanilla/wine, 6480.artisangoodscolorsvanilla/juice, 6480.artisangoodscolorsvanilla/driedfruit, 6480.artisangoodscolorsvanilla/pickles, 6480.artisangoodscolorsvanilla/jelly, 6480.artisangoodscolorsvanilla/honey",
+			"Target": "6480.artisangoodscolorsvanilla/wine, 6480.artisangoodscolorsvanilla/juice, 6480.artisangoodscolorsvanilla/driedfruit, 6480.artisangoodscolorsvanilla/pickles, 6480.artisangoodscolorsvanilla/jelly, 6480.artisangoodscolorsvanilla/honey, 6480.artisangoodscolorsvanilla/driedmushroom, 6480.artisangoodscolorsvanilla/roe, 6480.artisangoodscolorsvanilla/agedroe, 6480.artisangoodscolorsvanilla/mead",
 			"FromFile": "assets/{{TargetWithoutPath}}.png"
 		},
 		{
@@ -16,7 +16,8 @@
 					"SourceTextures": "6480.artisangoodscolorsvanilla/wine",
 					"SourceSpritePerIndex": 2,
 					"ConfigIconSpriteIndex": 2,
-					"PreserveIconScale": "0.5",
+					"SubIconScale": "0.5",
+					"ConfigSubIconItemId": "(O)398",
 					"Rules": [
 						{
 							"RequiredColor": "color_black",
@@ -303,7 +304,8 @@
 					"SourceTextures": "6480.artisangoodscolorsvanilla/juice",
 					"SourceSpritePerIndex": 2,
 					"ConfigIconSpriteIndex": 56,
-					"PreserveIconScale": "0.5",
+					"SubIconScale": "0.5",
+					"ConfigSubIconItemId": "(O)250",
 					"Rules": [
 						{
 							"RequiredColor": "color_black",
@@ -590,7 +592,8 @@
 					"SourceTextures": "6480.artisangoodscolorsvanilla/driedfruit",
 					"SourceSpritePerIndex": 2,
 					"ConfigIconSpriteIndex": 4,
-					"PreserveIconScale": "0.5",
+					"SubIconScale": "0.5",
+					"ConfigSubIconItemId": "(O)400",
 					"Rules": [
 						{
 							"RequiredColor": "color_black",
@@ -877,7 +880,8 @@
 					"SourceTextures": "6480.artisangoodscolorsvanilla/pickles",
 					"SourceSpritePerIndex": 2,
 					"ConfigIconSpriteIndex": 56,
-					"PreserveIconScale": "0.5",
+					"SubIconScale": "0.5",
+					"ConfigSubIconItemId": "(O)188",
 					"Rules": [
 						{
 							"RequiredColor": "color_black",
@@ -1164,7 +1168,8 @@
 					"SourceTextures": "6480.artisangoodscolorsvanilla/jelly",
 					"SourceSpritePerIndex": 2,
 					"ConfigIconSpriteIndex": 2,
-					"PreserveIconScale": "0.5",
+					"SubIconScale": "0.5",
+					"ConfigSubIconItemId": "(O)638",
 					"Rules": [
 						{
 							"RequiredColor": "color_black",
@@ -1451,7 +1456,8 @@
 					"SourceTextures": "6480.artisangoodscolorsvanilla/honey",
 					"SourceSpritePerIndex": 2,
 					"ConfigIconSpriteIndex": 108,
-					"PreserveIconScale": "0.5",
+					"SubIconScale": "0.5",
+					"ConfigSubIconItemId": "(O)376",
 					"Rules": [
 						{
 							"Preserve": {
@@ -1713,7 +1719,525 @@
 							"SpriteIndexList": 132
 						},
 					]
-				}
+				},
+				"DriedMushroom": {
+					"TypeIdentifier": "(O)",
+					"LocalItemId": "DriedMushroom",
+					"SourceTextures": "6480.artisangoodscolorsvanilla/driedmushroom",
+					"SourceSpritePerIndex": 2,
+					"ConfigIconSpriteIndex": 0,
+					"SubIconScale": "0.5",
+					"ConfigSubIconItemId": "(O)404",
+					"Rules": [
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_prismatic"
+							},
+							"SpriteIndexList": 40,
+							"Precedence": -400
+						},
+					]
+				},
+				"459": {
+					"TypeIdentifier": "(O)",
+					"LocalItemId": "459",
+					"SourceTextures": "6480.artisangoodscolorsvanilla/mead",
+					"SourceSpritePerIndex": 2,
+					"ConfigIconSpriteIndex": 34,
+					"SubIconScale": "0.5",
+					"ConfigSubIconItemId": "(O)595",
+					"Rules": [
+						{
+							"RequiredColor": "color_black",
+							"SpriteIndexList": 0
+						},
+						{
+							"RequiredColor": "color_dark_gray",
+							"SpriteIndexList": 10
+						},
+						{
+							"RequiredColor": "color_gray",
+							"SpriteIndexList": 20
+						},
+						{
+							"RequiredColor": "color_white",
+							"SpriteIndexList": 30
+						},
+						{
+							"RequiredColor": "color_iron",
+							"SpriteIndexList": 40
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_prismatic"
+							},
+							"SpriteIndexList": 50,
+							"Precedence": -400
+						},
+						{
+							"RequiredColor": "color_red",
+							"SpriteIndexList": 60
+						},
+						{
+							"RequiredColor": "color_dark_red",
+							"SpriteIndexList": 70
+						},
+						{
+							"RequiredColor": "color_pink",
+							"SpriteIndexList": 80
+						},
+						{
+							"RequiredColor": "color_salmon",
+							"SpriteIndexList": 90
+						},
+						{
+							"RequiredColor": "color_orange",
+							"SpriteIndexList": 8
+						},
+						{
+							"RequiredColor": "color_dark_orange",
+							"SpriteIndexList": 18
+						},
+						{
+							"RequiredColor": "color_brown",
+							"SpriteIndexList": 28
+							},
+						{
+							"RequiredColor": "color_dark_brown",
+							"SpriteIndexList": 38
+						},
+						{
+							"RequiredColor": "color_copper",
+							"SpriteIndexList": 48
+						},
+						{
+							"RequiredColor": "color_green",
+							"SpriteIndexList": 6
+						},
+						{
+							"RequiredColor": "color_dark_green",
+							"SpriteIndexList": 16
+						},
+						{
+							"RequiredColor": "color_lime",
+							"SpriteIndexList": 26
+						},
+						{
+							"RequiredColor": "color_yellow_green",
+							"SpriteIndexList": 36
+						},
+						{
+							"RequiredColor": "color_jade",
+							"SpriteIndexList": 46
+						},
+						{
+							"RequiredColor": "color_sea_green",
+							"SpriteIndexList": 56
+						},
+						{
+							"RequiredColor": "color_blue",
+							"SpriteIndexList": 2
+						},
+						{
+							"RequiredColor": "color_dark_blue",
+							"SpriteIndexList": 12
+						},
+						{
+							"RequiredColor": "color_light_cyan",
+							"SpriteIndexList": 22
+						},
+						{
+							"RequiredColor": "color_dark_cyan",
+							"SpriteIndexList": 32
+						},
+						{
+							"RequiredColor": "color_cyan",
+							"SpriteIndexList": 42
+						},
+						{
+							"RequiredColor": "color_aquamarine",
+							"SpriteIndexList": 52
+						},
+						{
+							"RequiredColor": "color_purple",
+							"SpriteIndexList": 4
+						},
+						{
+							"RequiredColor": "color_dark_purple",
+							"SpriteIndexList": 14
+						},
+						{
+							"RequiredColor": "color_dark_pink",
+							"SpriteIndexList": 24
+						},
+						{
+							"RequiredColor": "color_pale_violet_red",
+							"SpriteIndexList": 34
+						},
+						{
+							"RequiredColor": "color_poppyseed",
+							"SpriteIndexList": 44
+						},
+						{
+							"RequiredColor": "color_iridium",
+							"SpriteIndexList": 54
+						},
+						{
+							"RequiredColor": "color_yellow",
+							"SpriteIndexList": 62
+						},
+						{
+							"RequiredColor": "color_dark_yellow",
+							"SpriteIndexList": 72
+						},
+						{
+							"RequiredColor": "color_gold",
+							"SpriteIndexList": 82
+						},
+						{
+							"RequiredColor": "color_sand",
+							"SpriteIndexList": 92
+						},
+					]
+				},
+				"812": {
+					"TypeIdentifier": "(O)",
+					"LocalItemId": "812",
+					"SourceTextures": "6480.artisangoodscolorsvanilla/roe",
+					"SourceSpritePerIndex": 2,
+					"ConfigIconSpriteIndex": 8,
+					"SubIconScale": "0.5",
+					"ConfigSubIconItemId": "(O)139",
+					"Rules": [
+						{
+							"RequiredColor": "color_black",
+							"SpriteIndexList": 0
+						},
+						{
+							"RequiredColor": "color_dark_gray",
+							"SpriteIndexList": 10
+						},
+						{
+							"RequiredColor": "color_gray",
+							"SpriteIndexList": 20
+						},
+						{
+							"RequiredColor": "color_white",
+							"SpriteIndexList": 30
+						},
+						{
+							"RequiredColor": "color_iron",
+							"SpriteIndexList": 40
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_prismatic"
+							},
+							"SpriteIndexList": 50,
+							"Precedence": -400
+						},
+						{
+							"RequiredColor": "color_red",
+							"SpriteIndexList": 60
+						},
+						{
+							"RequiredColor": "color_dark_red",
+							"SpriteIndexList": 70
+						},
+						{
+							"RequiredColor": "color_pink",
+							"SpriteIndexList": 80
+						},
+						{
+							"RequiredColor": "color_salmon",
+							"SpriteIndexList": 90
+						},
+						{
+							"RequiredColor": "color_orange",
+							"SpriteIndexList": 8
+						},
+						{
+							"RequiredColor": "color_dark_orange",
+							"SpriteIndexList": 18
+						},
+						{
+							"RequiredColor": "color_brown",
+							"SpriteIndexList": 28
+							},
+						{
+							"RequiredColor": "color_dark_brown",
+							"SpriteIndexList": 38
+						},
+						{
+							"RequiredColor": "color_copper",
+							"SpriteIndexList": 48
+						},
+						{
+							"RequiredColor": "color_green",
+							"SpriteIndexList": 6
+						},
+						{
+							"RequiredColor": "color_dark_green",
+							"SpriteIndexList": 16
+						},
+						{
+							"RequiredColor": "color_lime",
+							"SpriteIndexList": 26
+						},
+						{
+							"RequiredColor": "color_yellow_green",
+							"SpriteIndexList": 36
+						},
+						{
+							"RequiredColor": "color_jade",
+							"SpriteIndexList": 46
+						},
+						{
+							"RequiredColor": "color_sea_green",
+							"SpriteIndexList": 56
+						},
+						{
+							"RequiredColor": "color_blue",
+							"SpriteIndexList": 2
+						},
+						{
+							"RequiredColor": "color_dark_blue",
+							"SpriteIndexList": 12
+						},
+						{
+							"RequiredColor": "color_light_cyan",
+							"SpriteIndexList": 22
+						},
+						{
+							"RequiredColor": "color_dark_cyan",
+							"SpriteIndexList": 32
+						},
+						{
+							"RequiredColor": "color_cyan",
+							"SpriteIndexList": 42
+						},
+						{
+							"RequiredColor": "color_aquamarine",
+							"SpriteIndexList": 52
+						},
+						{
+							"RequiredColor": "color_purple",
+							"SpriteIndexList": 4
+						},
+						{
+							"RequiredColor": "color_dark_purple",
+							"SpriteIndexList": 14
+						},
+						{
+							"RequiredColor": "color_dark_pink",
+							"SpriteIndexList": 24
+						},
+						{
+							"RequiredColor": "color_pale_violet_red",
+							"SpriteIndexList": 34
+						},
+						{
+							"RequiredColor": "color_poppyseed",
+							"SpriteIndexList": 44
+						},
+						{
+							"RequiredColor": "color_iridium",
+							"SpriteIndexList": 54
+						},
+						{
+							"RequiredColor": "color_yellow",
+							"SpriteIndexList": 62
+						},
+						{
+							"RequiredColor": "color_dark_yellow",
+							"SpriteIndexList": 72
+						},
+						{
+							"RequiredColor": "color_gold",
+							"SpriteIndexList": 82
+						},
+						{
+							"RequiredColor": "color_sand",
+							"SpriteIndexList": 92
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_138"
+							},
+							"SpriteIndexList": 58,
+							"Precedence": -400
+						},
+					]
+				},
+				"447": {
+					"TypeIdentifier": "(O)",
+					"LocalItemId": "447",
+					"SourceTextures": "6480.artisangoodscolorsvanilla/agedroe",
+					"SourceSpritePerIndex": 2,
+					"ConfigIconSpriteIndex": 8,
+					"SubIconScale": "0.5",
+					"ConfigSubIconItemId": "(O)139",
+					"Rules": [
+						{
+							"RequiredColor": "color_black",
+							"SpriteIndexList": 0
+						},
+						{
+							"RequiredColor": "color_dark_gray",
+							"SpriteIndexList": 10
+						},
+						{
+							"RequiredColor": "color_gray",
+							"SpriteIndexList": 20
+						},
+						{
+							"RequiredColor": "color_white",
+							"SpriteIndexList": 30
+						},
+						{
+							"RequiredColor": "color_iron",
+							"SpriteIndexList": 40
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "color_prismatic"
+							},
+							"SpriteIndexList": 50,
+							"Precedence": -400
+						},
+						{
+							"RequiredColor": "color_red",
+							"SpriteIndexList": 60
+						},
+						{
+							"RequiredColor": "color_dark_red",
+							"SpriteIndexList": 70
+						},
+						{
+							"RequiredColor": "color_pink",
+							"SpriteIndexList": 80
+						},
+						{
+							"RequiredColor": "color_salmon",
+							"SpriteIndexList": 90
+						},
+						{
+							"RequiredColor": "color_orange",
+							"SpriteIndexList": 8
+						},
+						{
+							"RequiredColor": "color_dark_orange",
+							"SpriteIndexList": 18
+						},
+						{
+							"RequiredColor": "color_brown",
+							"SpriteIndexList": 28
+							},
+						{
+							"RequiredColor": "color_dark_brown",
+							"SpriteIndexList": 38
+						},
+						{
+							"RequiredColor": "color_copper",
+							"SpriteIndexList": 48
+						},
+						{
+							"RequiredColor": "color_green",
+							"SpriteIndexList": 6
+						},
+						{
+							"RequiredColor": "color_dark_green",
+							"SpriteIndexList": 16
+						},
+						{
+							"RequiredColor": "color_lime",
+							"SpriteIndexList": 26
+						},
+						{
+							"RequiredColor": "color_yellow_green",
+							"SpriteIndexList": 36
+						},
+						{
+							"RequiredColor": "color_jade",
+							"SpriteIndexList": 46
+						},
+						{
+							"RequiredColor": "color_sea_green",
+							"SpriteIndexList": 56
+						},
+						{
+							"RequiredColor": "color_blue",
+							"SpriteIndexList": 2
+						},
+						{
+							"RequiredColor": "color_dark_blue",
+							"SpriteIndexList": 12
+						},
+						{
+							"RequiredColor": "color_light_cyan",
+							"SpriteIndexList": 22
+						},
+						{
+							"RequiredColor": "color_dark_cyan",
+							"SpriteIndexList": 32
+						},
+						{
+							"RequiredColor": "color_cyan",
+							"SpriteIndexList": 42
+						},
+						{
+							"RequiredColor": "color_aquamarine",
+							"SpriteIndexList": 52
+						},
+						{
+							"RequiredColor": "color_purple",
+							"SpriteIndexList": 4
+						},
+						{
+							"RequiredColor": "color_dark_purple",
+							"SpriteIndexList": 14
+						},
+						{
+							"RequiredColor": "color_dark_pink",
+							"SpriteIndexList": 24
+						},
+						{
+							"RequiredColor": "color_pale_violet_red",
+							"SpriteIndexList": 34
+						},
+						{
+							"RequiredColor": "color_poppyseed",
+							"SpriteIndexList": 44
+						},
+						{
+							"RequiredColor": "color_iridium",
+							"SpriteIndexList": 54
+						},
+						{
+							"RequiredColor": "color_yellow",
+							"SpriteIndexList": 62
+						},
+						{
+							"RequiredColor": "color_dark_yellow",
+							"SpriteIndexList": 72
+						},
+						{
+							"RequiredColor": "color_gold",
+							"SpriteIndexList": 82
+						},
+						{
+							"RequiredColor": "color_sand",
+							"SpriteIndexList": 92
+						},
+						{
+							"Preserve": {
+								"RequiredContextTags": "id_o_138"
+							},
+							"SpriteIndexList": 58,
+							"Precedence": -400
+						},
+					]
+				},
 			}
 		}
 	]
